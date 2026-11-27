@@ -1,0 +1,13 @@
+package fr.esiee.digitalbooks.catalog;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface BookRepository extends JpaRepository<Book, Long> {
+
+    List<Book> findByCategoryIgnoreCase(String category);
+
+    List<Book> findByTitleContainingIgnoreCaseOrAuthorContainingIgnoreCaseOrDescriptionContainingIgnoreCase(
+            String title, String author, String description);
+}
