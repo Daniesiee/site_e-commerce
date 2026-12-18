@@ -37,6 +37,7 @@ Prérequis : **JDK 21 ou plus** et **Node.js 20 ou plus**. Maven n'est pas néce
 ## Avancement des fonctionnalités
 
 - [x] Catalogue de livres (liste, détail, ajout, filtre par rubrique)
+- [x] Maquette IHM complète du TP2 dans le frontend (tous les écrans, voir frontend/README.md)
 - [x] Recherche simulée (`/api/search`, plein texte) en attendant le vrai RAG
 - [ ] Comptes utilisateurs et authentification
 - [ ] Abonnements

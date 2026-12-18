@@ -21,7 +21,7 @@ class DigitalbooksApplicationTests {
     void listsSeededBooks() throws Exception {
         mvc.perform(get("/api/books"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.length()").value(4));
+                .andExpect(jsonPath("$.length()").value(8));
     }
 
     @Test
